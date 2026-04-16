@@ -1,0 +1,2 @@
+[console_scripts]
+jio-english = jio_english.__main__:main
